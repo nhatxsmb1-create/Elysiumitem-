@@ -58,7 +58,7 @@ public class TrangBiGui extends ElysiumGui {
             handleSlotClick(player, AccessorySlotData.SlotType.CORE, "Lõi Kỹ Năng", slotData);
         }));
 
-        setButton(20, new GuiButton(getSlotItem(slotData.getNecklace(), "Dây Chuyền", Material.CHAIN), e -> {
+        setButton(20, new GuiButton(getSlotItem(slotData.getNecklace(), "Dây Chuyền", Material.IRON_CHAIN), e -> {
             e.setCancelled(true);
             handleSlotClick(player, AccessorySlotData.SlotType.NECKLACE, "NECKLACE", slotData);
         }));
