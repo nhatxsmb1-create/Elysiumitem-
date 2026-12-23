@@ -9,7 +9,7 @@ database:
     port: 3306
     database: elysium
     username: root
-    password: password
+    password: ""  # dien mat khau MySQL cua ban neu dung mysql
 
 
 # Armor/Accessory settings
